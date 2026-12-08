@@ -12,6 +12,11 @@ async function AddMsg(writing, from, content, date) {
     div_msg.append(div_bull);
 
     if (writing) {
+        document.getElementById("scroll").scrollTo({
+            top: document.getElementById("scroll").scrollHeight,
+            behavior: "smooth"
+        });
+
         div_msg.classList.add("writing");
 
         var div_dot = document.createElement("div");
@@ -20,7 +25,7 @@ async function AddMsg(writing, from, content, date) {
         div_bull.append(div_dot.cloneNode());
         div_bull.append(div_dot.cloneNode());
         
-        await delay(Math.min(500 + content.length * 10, 5000));
+        // await delay(Math.min(500 + content.length * 10, 5000));
 
         div_msg.classList.add("writing_end");
         setTimeout(() => {
@@ -38,9 +43,18 @@ async function AddMsg(writing, from, content, date) {
     span_content.innerText = content;
     div_bull.append(span_content);
 
+    
+    
+
     text += `${from} : ${content}\n`;
     
-    if (writing) await delay(550);
+    if (writing) {
+        document.getElementById("scroll").scrollTo({
+            top: document.getElementById("scroll").scrollHeight,
+            behavior: "smooth"
+        });
+        await delay(550);
+    }
 }
 
 var text = "";
@@ -113,4 +127,6 @@ async function clickLoandMsg() {
     writing = false;
 }
 
-addEventListener("click", clickLoandMsg)
+document.addEventListener("DOMContentLoaded", () => {
+    addEventListener("click", clickLoandMsg)
+});
