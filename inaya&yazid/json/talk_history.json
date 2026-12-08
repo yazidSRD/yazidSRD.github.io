@@ -1,0 +1,308 @@
+{
+  "Outgoing Calls": [
+    {
+      "Date & Time": "2026-10-25 20:52:44 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 4,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-25 19:42:59 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 5,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 21:45:12 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 2,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 19:23:24 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Initiated",
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 24,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 18:58:39 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 12,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 09:27:17 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "strasbourg",
+      "Country": "FR",
+      "Length (sec)": 8,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-22 08:00:58 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Initiated",
+      "City": "mulhouse",
+      "Country": "FR",
+      "Length (sec)": 13,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-14 16:27:19 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "homecourt",
+      "Country": "FR",
+      "Length (sec)": 3,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-10 08:04:45 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Initiated",
+      "City": "roanne",
+      "Country": "FR",
+      "Length (sec)": 2,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-10 08:04:37 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Initiated",
+      "City": "roanne",
+      "Country": "FR",
+      "Length (sec)": 34,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-05 20:03:07 UTC",
+      "Type": "VIDEO",
+      "People in Chat": 2,
+      "Result": "Call Initiated",
+      "City": "kaysersberg",
+      "Country": "FR",
+      "Length (sec)": 2,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-04 19:21:07 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "mulhouse",
+      "Country": "FR",
+      "Length (sec)": 9,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-09-30 17:28:28 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Initiated",
+      "City": "strasbourg",
+      "Country": "FR",
+      "Length (sec)": 21,
+      "Network": "MOBILE"
+    }
+  ],
+  "Incoming Calls": [
+    {
+      "Date & Time": "2026-10-25 21:03:47 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 10,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-25 20:52:04 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Received",
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 19,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 21:48:16 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 2,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 19:25:46 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "bicqueley",
+      "Country": "FR",
+      "Length (sec)": 1,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-22 08:01:12 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "sarrebourg",
+      "Country": "FR",
+      "Length (sec)": 3,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-04 15:16:04 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "Result": "Call Succeeded",
+      "City": "mulhouse",
+      "Country": "FR",
+      "Length (sec)": 7,
+      "Network": "MOBILE"
+    }
+  ],
+  "Completed Calls": [
+    {
+      "Date & Time": "2026-10-25 21:52:47 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 2939,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-25 20:57:03 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 259,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-25 20:44:45 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "altorf",
+      "Country": "FR",
+      "Length (sec)": 3705,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 22:39:48 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "bicqueley",
+      "Country": "FR",
+      "Length (sec)": 3091,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 21:46:02 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 49,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 21:41:12 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 8126,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 19:21:45 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "colmar",
+      "Country": "FR",
+      "Length (sec)": 1386,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-23 09:28:25 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "strasbourg",
+      "Country": "FR",
+      "Length (sec)": 68,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-22 08:03:22 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "strasbourg",
+      "Country": "FR",
+      "Length (sec)": 129,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-14 16:27:31 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "homecourt",
+      "Country": "FR",
+      "Length (sec)": 12,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-04 19:21:31 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "mulhouse",
+      "Country": "FR",
+      "Length (sec)": 24,
+      "Network": "MOBILE"
+    },
+    {
+      "Date & Time": "2026-10-04 15:16:32 UTC",
+      "Type": "AUDIO",
+      "People in Chat": 2,
+      "City": "aubertans",
+      "Country": "FR",
+      "Length (sec)": 28,
+      "Network": "MOBILE"
+    }
+  ],
+  "Chat Sessions": [],
+  "Game Sessions": []
+}
