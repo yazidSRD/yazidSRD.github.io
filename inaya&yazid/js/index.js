@@ -96,7 +96,7 @@ function LoadMsgs(msgs) {
 }
 
 window.addEventListener('load', function () {
-    
+    addEventListener("click", clickLoandMsg)
     // LoadMsgs(inaya);
     // LoadMsgs(inaya2);
     // AddMsg(true, "she", "salut", "date");
@@ -127,6 +127,6 @@ async function clickLoandMsg() {
     writing = false;
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-    addEventListener("click", clickLoandMsg)
-});
+// document.addEventListener("DOMContentLoaded", () => {
+//     addEventListener("click", clickLoandMsg)
+// });
