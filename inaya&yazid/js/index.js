@@ -5,12 +5,13 @@ async function AddMsg(writing, from, content, date) {
     const Conv = document.getElementById("conv");
     
     var div_msg = document.createElement("div");
+    div_msg.tabIndex = -1;
     div_msg.classList.add("msg", from);
     Conv.append(div_msg);
     
     var div_bull = document.createElement("div");
     div_msg.append(div_bull);
-
+    
     if (writing) {
         document.getElementById("scroll").scrollTo({
             top: document.getElementById("scroll").scrollHeight,
@@ -43,11 +44,22 @@ async function AddMsg(writing, from, content, date) {
     span_content.innerText = content;
     div_bull.append(span_content);
 
-    
-    
-
     text += `${from} : ${content}\n`;
+
+    div_bull.addEventListener("click", (e) => {
+        e.stopPropagation();
+        div_msg.focus();
+                console.log(4516+1);
+    });
     
+    div_msg.addEventListener("focus", () => {
+        console.log("La div a le focus !");
+    });
+
+    div_msg.addEventListener("blur", () => {
+        console.log("La div a perdu le focus !");
+    });
+
     if (writing) {
         document.getElementById("scroll").scrollTo({
             top: document.getElementById("scroll").scrollHeight,
@@ -57,6 +69,22 @@ async function AddMsg(writing, from, content, date) {
     }
 }
 
+async function AddDate(date, day) {
+    const Conv = document.getElementById("conv");
+    
+    var div_date = document.createElement("div");
+    div_date.classList.add("msg", "blur");
+
+    var span_day = document.createElement("span");
+    span_day.innerText = `jour ${day}`;
+    div_date.append(span_day);
+
+    var span_date = document.createElement("span");
+    span_date.innerText = date;
+    div_date.append(span_date);
+
+    Conv.append(div_date);
+}
 var text = "";
 
 function LoadMsgs(msgs) {
@@ -116,7 +144,19 @@ async function clickLoandMsg() {
 
     while (msg.From == user) {
     // while (true) {
-        await AddMsg(true, msg.From, msg.Content, msg["Created(microseconds)"]);
+        switch (msg.Type) {
+            case "TEXT":
+                await AddMsg(true, msg.From, msg.Content, msg["Created(microseconds)"]);
+                break;
+            case "DATE":
+                await AddDate(msg.Date, msg.Day);
+                break;
+            default:
+                console.log(LastMsg+1);
+                console.log(msg);
+                break;
+        }
+        
         
         LastMsg++;
         
