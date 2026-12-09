@@ -296,9 +296,12 @@ window.addEventListener('load', async function () {
 
     DivConv.addEventListener('pointerup', (e) => {
         MouseStartX = null;
-
-        // sheet.cssRules[0].style.width = 0;
-        // sheet.cssRules[0].style.marginLeft = 0;
+    });
+    DivConv.addEventListener('pointercancel', (e) => {
+        MouseStartX = null;
+    });
+    DivConv.addEventListener('pointerleave', (e) => {
+        MouseStartX = null;
     });
 
     setInterval(function name(params) {
@@ -314,8 +317,6 @@ window.addEventListener('load', async function () {
     
     
     }, 0)
-    // element.addEventListener('pointercancel', () => clearTimeout(timer));
-    // element.addEventListener('pointerleave', () => clearTimeout(timer));
 
 
     // addEventListener("click", clickLoandMsg)
