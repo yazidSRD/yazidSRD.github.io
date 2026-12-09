@@ -297,9 +297,9 @@ window.addEventListener('load', async function () {
     DivConv.addEventListener('pointerup', (e) => {
         MouseStartX = null;
     });
-    DivConv.addEventListener('pointercancel', (e) => {
-        MouseStartX = null;
-    });
+    // DivConv.addEventListener('pointercancel', (e) => {
+    //     MouseStartX = null;
+    // });
     DivConv.addEventListener('pointerleave', (e) => {
         MouseStartX = null;
     });
