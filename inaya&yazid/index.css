@@ -29,6 +29,7 @@ body {
     padding: 0 15px 0 15px;
     overflow-y: scroll;
     -ms-overflow-style: none;  /* IE and Edge */
+    touch-action: pan-y;
 }
 #conv::-webkit-scrollbar {
   display: none;
