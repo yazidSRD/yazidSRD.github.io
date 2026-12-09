@@ -300,9 +300,9 @@ window.addEventListener('load', async function () {
     // DivConv.addEventListener('pointercancel', (e) => {
     //     MouseStartX = null;
     // });
-    DivConv.addEventListener('pointerleave', (e) => {
-        MouseStartX = null;
-    });
+    // DivConv.addEventListener('pointerleave', (e) => {
+    //     MouseStartX = null;
+    // });
 
     setInterval(function name(params) {
         if (MouseStartX != null) return;
@@ -330,7 +330,7 @@ window.addEventListener('load', async function () {
     // console.log(d);
     new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul").playAnim();
     new ContentText(1, "she", 1788866106449, "t'es nul").playAnim();
-    new ContentDate(1, "him", "1", "8 septembre 2026").playAnim();
+    new ContentDate(1, "him", "2", "8 septembre 2026").playAnim();
     new ContentCarde(1, "narrator", "cliquez-sur.png", "cliquez pour recevoir les message suivant");
     new ContentCarde(1, "narrator", "defilement-horizontal.png", "defilez vers la gauche pour afficher l'heure du message");
 })
