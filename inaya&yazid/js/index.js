@@ -35,6 +35,12 @@ Content.prototype.spawn         = function () {
 Content.prototype.destroy  = function () {
     this.div.remove();
 };
+Content.prototype.goTo  = function () {
+    document.getElementById("conv").scrollTo({
+        top: document.getElementById("conv").scrollHeight,
+        behavior: "smooth"
+    });
+};
 
 function ContentText(id, from, time, text) {
     Content.call(this, id, from, "text", time);
@@ -54,6 +60,8 @@ ContentText.prototype.playAnim  = async function () {
 
     this.divBull.classList.add("writing");
 
+    this.goTo();
+    
     var div_dot = document.createElement("div");
 
     this.divBull.append(div_dot.cloneNode());
@@ -71,6 +79,8 @@ ContentText.prototype.playAnim  = async function () {
     this.divBull.innerText  = "";
     
     this.show();
+
+    this.goTo();
 
     await delay(600);
     
@@ -109,6 +119,8 @@ ContentDate.prototype = Object.create(Content.prototype);
 ContentDate.prototype.constructor   = ContentDate;
 ContentDate.prototype.playAnim  = async function () {
     this.divDate.classList.add("blur");
+
+    this.goTo();
 
     await delay(1000);
     
@@ -328,11 +340,11 @@ window.addEventListener('load', async function () {
     await delay(200);
     // var d = new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul");
     // console.log(d);
-    // new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul").playAnim();
-    // new ContentText(1, "she", 1788866106449, "t'es nul").playAnim();
-    // new ContentDate(1, "him", "4", "8 septembre 2026").playAnim();
     new ContentCarde(1, "narrator", "cliquez-sur.png", "cliquez pour recevoir les message suivant");
     new ContentCarde(1, "narrator", "defilement-horizontal.png", "defilez vers la gauche pour afficher l'heure du message");
+    // new ContentDate(1, "him", "4", "8 septembre 2026").playAnim();
+    // new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul").playAnim();
+    // new ContentText(1, "she", 1788866106449, "t'es nul").playAnim();
 })
 
 var LastMsg = -1;
