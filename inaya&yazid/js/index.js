@@ -281,7 +281,7 @@ window.addEventListener('load', async function () {
 
         sheet.cssRules[0].style.width = 0;
         sheet.cssRules[0].style.marginLeft = 0;
-    });
+    }, true);
 
 
     DivConv.addEventListener('pointermove', (e) => {
@@ -292,11 +292,11 @@ window.addEventListener('load', async function () {
 
         sheet.cssRules[0].style.width = Math.min(lenght-25, 60);
         sheet.cssRules[0].style.marginLeft = Math.max(Math.min(lenght, 25),0);
-    });
+    }, true);
 
     DivConv.addEventListener('pointerup', (e) => {
         MouseStartX = null;
-    });
+    }, true);
     // DivConv.addEventListener('pointercancel', (e) => {
     //     MouseStartX = null;
     // });
