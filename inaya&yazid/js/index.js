@@ -328,9 +328,9 @@ window.addEventListener('load', async function () {
     await delay(200);
     // var d = new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul");
     // console.log(d);
-    new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul").playAnim();
-    new ContentText(1, "she", 1788866106449, "t'es nul").playAnim();
-    new ContentDate(1, "him", "4", "8 septembre 2026").playAnim();
+    // new ContentText(1, "him", 1788866106449, "mais ça a l’air tellement nul").playAnim();
+    // new ContentText(1, "she", 1788866106449, "t'es nul").playAnim();
+    // new ContentDate(1, "him", "4", "8 septembre 2026").playAnim();
     new ContentCarde(1, "narrator", "cliquez-sur.png", "cliquez pour recevoir les message suivant");
     new ContentCarde(1, "narrator", "defilement-horizontal.png", "defilez vers la gauche pour afficher l'heure du message");
 })
@@ -349,10 +349,10 @@ async function clickLoandMsg() {
     // while (true) {
         switch (msg.Type) {
             case "TEXT":
-                await AddMsg(true, msg.From, msg.Content, msg["Created(microseconds)"]);
+                await new ContentText(LastMsg+1, msg.From, msg.microseconds, msg.Content).playAnim();
                 break;
             case "DATE":
-                await AddDate(msg.Date, msg.Day);
+                await new ContentDate(LastMsg+1, msg.From, msg.Day, msg.Date).playAnim();
                 break;
             default:
                 console.log(LastMsg+1);
@@ -371,7 +371,7 @@ async function clickLoandMsg() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    // document.body.addEventListener("click", clickLoandMsg)
+    document.body.addEventListener("click", clickLoandMsg)
 
     
 
