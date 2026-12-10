@@ -6668,9 +6668,9 @@ const inaya = [
     },
     {
         "From": "she",
-        "Type": "MEDIA",
+        "Type": "IMAGE",
         "Created": "2026-09-09 13:38:17 UTC",
-        "Content": "",
+        "Image": "racagnaque.png",
         "Conversation Title": null,
         "IsSender": false,
         "microseconds": 1788961097900,
@@ -15831,9 +15831,9 @@ const inaya = [
     },
     {
         "From": "him",
-        "Type": "MEDIA",
+        "Type": "IMAGE",
         "Created": "2026-09-10 00:18:51 UTC",
-        "Content": "",
+        "Image": "him.png",
         "Conversation Title": null,
         "IsSender": true,
         "microseconds": 1788999531574,
@@ -16128,9 +16128,9 @@ const inaya = [
     },
     {
         "From": "she",
-        "Type": "MEDIA",
+        "Type": "IMAGE",
         "Created": "2026-09-10 00:24:25 UTC",
-        "Content": "",
+        "Image": "she.png",
         "Conversation Title": null,
         "IsSender": false,
         "microseconds": 1788999865577,
@@ -84771,6 +84771,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "18 septembre 2026",
+        "Day" : "11",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-09-18 02:04:03 UTC",
@@ -89675,6 +89681,12 @@ const inaya = [
         "microseconds": 1789765297677,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "19 septembre 2026",
+        "Day" : "12",
     },
     {
         "From": "him",
@@ -97883,6 +97895,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "20 septembre 2026",
+        "Day" : "13",
+    },
+    {
         "From": "him",
         "Type": "STATUSERASEDMESSAGE",
         "Created": "2026-09-20 05:15:54 UTC",
@@ -101271,6 +101289,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "21 septembre 2026",
+        "Day" : "14",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-09-21 01:10:23 UTC",
@@ -101764,6 +101788,12 @@ const inaya = [
         "microseconds": 1790028132191,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "22 septembre 2026",
+        "Day" : "15",
     },
     {
         "From": "she",
@@ -105746,6 +105776,12 @@ const inaya = [
         "microseconds": 1790112650374,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "23 septembre 2026",
+        "Day" : "16",
     },
     {
         "From": "him",
@@ -123161,6 +123197,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "24 septembre 2026",
+        "Day" : "17",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-09-24 09:45:23 UTC",
@@ -129321,6 +129363,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "25 septembre 2026",
+        "Day" : "18",
+    },
+    {
         "From": "him",
         "Type": "STATUSERASEDMESSAGE",
         "Created": "2026-09-25 09:13:53 UTC",
@@ -132168,6 +132216,12 @@ const inaya = [
         "microseconds": 1790378076304,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "26 septembre 2026",
+        "Day" : "19",
     },
     {
         "From": "him",
@@ -136372,6 +136426,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "27 septembre 2026",
+        "Day" : "20",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-09-27 03:38:01 UTC",
@@ -138625,6 +138685,12 @@ const inaya = [
         "microseconds": 1790541510342,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "28 septembre 2026",
+        "Day" : "21",
     },
     {
         "From": "him",
@@ -147436,6 +147502,12 @@ const inaya = [
         "microseconds": 1790627235184,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "29 septembre 2026",
+        "Day" : "22",
     },
     {
         "From": "him",
@@ -156546,6 +156618,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "30 septembre 2026",
+        "Day" : "23",
+    },
+    {
         "From": "she",
         "Type": "TEXT",
         "Created": "2026-09-30 12:12:04 UTC",
@@ -160119,6 +160197,12 @@ const inaya = [
         "microseconds": 1790802711288,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "1 octobre 2026",
+        "Day" : "24",
     },
     {
         "From": "him",
@@ -165586,6 +165670,12 @@ const inaya = [
         "microseconds": 1790885643016,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "2 octobre 2026",
+        "Day" : "25",
     },
     {
         "From": "him",
@@ -176951,6 +177041,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "3 octobre 2026",
+        "Day" : "26",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-03 04:33:37 UTC",
@@ -178951,6 +179047,12 @@ const inaya = [
         "microseconds": 1791060461342,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "4 octobre 2026",
+        "Day" : "27",
     },
     {
         "From": "him",
@@ -183483,6 +183585,12 @@ const inaya = [
         "microseconds": 1791151234801,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "5 octobre 2026",
+        "Day" : "28",
     },
     {
         "From": "him",
@@ -188281,6 +188389,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "6 octobre 2026",
+        "Day" : "29",
+    },
+    {
         "From": "she",
         "Type": "TEXT",
         "Created": "2026-10-06 05:42:34 UTC",
@@ -190657,6 +190771,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "7 octobre 2026",
+        "Day" : "30",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-07 06:58:28 UTC",
@@ -192494,6 +192614,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "8 octobre 2026",
+        "Day" : "31",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-08 00:49:34 UTC",
@@ -194318,6 +194444,12 @@ const inaya = [
         "microseconds": 1791495749177,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "9 octobre 2026",
+        "Day" : "32",
     },
     {
         "From": "she",
@@ -198687,6 +198819,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "10 octobre 2026",
+        "Day" : "33",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-10 04:11:36 UTC",
@@ -199015,6 +199153,12 @@ const inaya = [
         "microseconds": 1791661724518,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "11 octobre 2026",
+        "Day" : "34",
     },
     {
         "From": "him",
@@ -199576,6 +199720,12 @@ const inaya = [
         "microseconds": 1791750529144,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "12 octobre 2026",
+        "Day" : "35",
     },
     {
         "From": "she",
@@ -203989,6 +204139,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "13 octobre 2026",
+        "Day" : "36",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-13 01:26:33 UTC",
@@ -206616,6 +206772,12 @@ const inaya = [
         "microseconds": 1791920095562,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "14 octobre 2026",
+        "Day" : "37",
     },
     {
         "From": "him",
@@ -215869,6 +216031,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "15 octobre 2026",
+        "Day" : "38",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-15 03:05:58 UTC",
@@ -224966,6 +225134,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "16 octobre 2026",
+        "Day" : "39",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-16 01:25:19 UTC",
@@ -230268,6 +230442,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "17 octobre 2026",
+        "Day" : "40",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-17 03:33:24 UTC",
@@ -232114,6 +232294,12 @@ const inaya = [
         "microseconds": 1792266049678,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "18 octobre 2026",
+        "Day" : "41",
     },
     {
         "From": "him",
@@ -244271,6 +244457,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "19 octobre 2026",
+        "Day" : "42",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-19 08:27:20 UTC",
@@ -245281,6 +245473,12 @@ const inaya = [
         "microseconds": 1792447004557,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "20 octobre 2026",
+        "Day" : "43",
     },
     {
         "From": "him",
@@ -246537,6 +246735,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "21 octobre 2026",
+        "Day" : "44",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-21 06:20:49 UTC",
@@ -247195,6 +247399,12 @@ const inaya = [
         "microseconds": 1792620041666,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "22 octobre 2026",
+        "Day" : "45",
     },
     {
         "From": "him",
@@ -253577,6 +253787,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "23 octobre 2026",
+        "Day" : "46",
+    },
+    {
         "From": "she",
         "Type": "STATUSERASEDMESSAGE",
         "Created": "2026-10-23 05:27:05 UTC",
@@ -254392,9 +254608,10 @@ const inaya = [
     },
     {
         "From": "him",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-23 19:21:46 UTC",
         "Content": "",
+        "Length": 1386,
         "Conversation Title": null,
         "IsSender": true,
         "microseconds": 1792783306256,
@@ -254403,9 +254620,10 @@ const inaya = [
     },
     {
         "From": "him",
-        "Type": "STATUSCALLMISSEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-23 19:23:24 UTC",
         "Content": "",
+        "Length": 0,
         "Conversation Title": null,
         "IsSender": true,
         "microseconds": 1792783404357,
@@ -254436,8 +254654,9 @@ const inaya = [
     },
     {
         "From": "she",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-23 21:41:12 UTC",
+        "Length": 8126,
         "Content": "",
         "Conversation Title": null,
         "IsSender": false,
@@ -254524,8 +254743,9 @@ const inaya = [
     },
     {
         "From": "him",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-23 21:46:02 UTC",
+        "Length": 49,
         "Content": "",
         "Conversation Title": null,
         "IsSender": true,
@@ -254645,14 +254865,21 @@ const inaya = [
     },
     {
         "From": "she",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-23 22:39:48 UTC",
         "Content": "",
+        "Length": 3091,
         "Conversation Title": null,
         "IsSender": false,
         "microseconds": 1792795188047,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "24 octobre 2026",
+        "Day" : "47",
     },
     {
         "From": "him",
@@ -255315,6 +255542,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "25 octobre 2026",
+        "Day" : "48",
+    },
+    {
         "From": "she",
         "Type": "TEXT",
         "Created": "2026-10-25 09:23:10 UTC",
@@ -255866,9 +256099,10 @@ const inaya = [
     },
     {
         "From": "him",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-25 20:44:46 UTC",
         "Content": "",
+        "Length": 3705,
         "Conversation Title": null,
         "IsSender": true,
         "microseconds": 1792961086026,
@@ -255877,9 +256111,10 @@ const inaya = [
     },
     {
         "From": "she",
-        "Type": "STATUSCALLMISSEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-25 20:52:04 UTC",
         "Content": "",
+        "Length": 0,
         "Conversation Title": null,
         "IsSender": false,
         "microseconds": 1792961524182,
@@ -255888,9 +256123,10 @@ const inaya = [
     },
     {
         "From": "him",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-25 20:57:03 UTC",
         "Content": "",
+        "Length": 259,
         "Conversation Title": null,
         "IsSender": true,
         "microseconds": 1792961823068,
@@ -255899,14 +256135,21 @@ const inaya = [
     },
     {
         "From": "she",
-        "Type": "STATUSCALLENDEDAUDIO",
+        "Type": "CALL",
         "Created": "2026-10-25 21:52:46 UTC",
         "Content": "",
+        "Length": 2939,
         "Conversation Title": null,
         "IsSender": false,
         "microseconds": 1792965166937,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "26 octobre 2026",
+        "Day" : "49",
     },
     {
         "From": "him",
@@ -263411,6 +263654,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "27 octobre 2026",
+        "Day" : "50",
+    },
+    {
         "From": "him",
         "Type": "TEXT",
         "Created": "2026-10-27 03:21:04 UTC",
@@ -269525,6 +269774,12 @@ const inaya = [
         "microseconds": 1793138700859,
         "IsSaved": false,
         "Media IDs": ""
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "28 octobre 2026",
+        "Day" : "51",
     },
     {
         "From": "him",
@@ -283596,6 +283851,12 @@ const inaya = [
         "Media IDs": ""
     },
     {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "29 octobre 2026",
+        "Day" : "52",
+    },
+    {
         "From": "she",
         "Type": "TEXT",
         "Created": "2026-10-29 08:28:03 UTC",
@@ -284694,5 +284955,23 @@ const inaya = [
         "microseconds": 1793303721964,
         "IsSaved": false,
         "Media IDs": ""
-    }
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "30 octobre 2026",
+        "Day" : "53",
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "31 octobre 2026",
+        "Day" : "54",
+    },
+    {
+        "From": "narrator",
+        "Type": "DATE",
+        "Date" : "1 novembre 2026",
+        "Day" : "55",
+    },
 ]

@@ -2,7 +2,9 @@ html {
     /* width: 804px;
     height: 1137px; */
     font-family: sans-serif;
+    -webkit-user-select: none;
     user-select: none;
+    -webkit-touch-callout: none;
 }
 
 body {
@@ -269,4 +271,80 @@ body {
     word-wrap:break-word;
     display:block;
     overflow: hidden;
+    align-content: center;
+    
 }
+
+/* /////////////////////////////////////////// */
+
+.contentImage {
+    max-width: 160px;
+    max-height: 280px;
+}
+
+.contentImage > img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 20px;
+}
+
+.contentImage.him {
+    margin-left: auto;
+}
+
+.contentImage.she {
+    place-self: flex-start;
+    margin-right: auto;
+}
+
+/* /////////////////////////////////////////// */
+
+.contentCall {
+    height: 40px;
+    background-color: #101010;
+    /* width: 100%; */
+    box-sizing: border-box;
+    border-radius: 20px;
+    /* margin: 0 5px 0 5px; */
+    display: flex;
+    flex-direction: row;
+}
+
+.contentCall.him {
+    background-color: #3786f6;
+    margin-left: auto;
+}
+
+.contentCall.she {
+    background-color: #e952a2;
+    place-self: flex-start;
+    margin-right: auto;
+}
+
+.contentCall > div {
+    /* height: 100%; */
+    /* width: 60px; */
+    aspect-ratio: 1;
+    border-radius: 10px;
+    margin: 10px;
+    /* background-color: #252525; */
+}
+
+.contentCall > div > img {
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10%;
+}
+
+.contentCall > span {
+    flex: 1;
+    margin: 10px 20px 10px 0px;
+    word-wrap:break-word;
+    display:block;
+    overflow: hidden;
+    align-content: center;
+    
+}
+
+/* /////////////////////////////////////////// */
