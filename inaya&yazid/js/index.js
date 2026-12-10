@@ -69,7 +69,7 @@ async function LoadContent(dataId, anim) {
             
             break;
         case "CALL":
-            content = new ContentCall(dataId, data.From, data.microseconde, data.Lenght);
+            content = new ContentCall(dataId, data.From, data.microseconde, data.Length);
             
             break;
         default:
