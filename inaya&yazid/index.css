@@ -2,25 +2,27 @@ html {
     /* width: 804px;
     height: 1137px; */
     font-family: sans-serif;
-    -webkit-user-select: none;
     user-select: none;
+    -webkit-user-select: none;
     -webkit-touch-callout: none;
 }
 
 body {
     width: 100%;
     height: 100%;
-    display: flex;
-    flex-direction: column;
+    /* display: flex; */
+    /* flex-direction: column; */
     align-items: center;
     margin: 0;
     background-color: #000000;
     color: #ffffff;
+    overflow: hidden;
 }
 
 #conv {
     max-width: 600px;
-    height: 100%;
+    height: calc(100% + 100px);
+    max-height: calc(100% + 100px);
     width: 100%;
     /* display: flex;
     flex-direction: column;
@@ -28,10 +30,11 @@ body {
     /* overflow: scroll; */
     /* overflow-x: visible; */
     box-sizing: border-box;
-    padding: 0 15px 0 15px;
+    padding: 50px 15px 50px 15px;
     overflow-y: scroll;
     -ms-overflow-style: none;  /* IE and Edge */
     touch-action: pan-y;
+    background-color: #52e978;
 }
 #conv::-webkit-scrollbar {
   display: none;
@@ -163,6 +166,8 @@ body {
     width: 0px;
     /* text-align: center; */
     animation: test 1s infinite;
+    color: #c2c2c2;
+    font-size: 12px;
 }
 
 
