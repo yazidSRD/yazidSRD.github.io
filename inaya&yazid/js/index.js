@@ -17,7 +17,7 @@ var text = "";
 
 const MaxContent        = 100;
 var CurrentContentId    = 0;
-var ProgressContentId   = 50;
+var ProgressContentId   = -1;
 
 const Modes = Object.freeze({
     Explorer    : "explorer",
@@ -193,7 +193,7 @@ window.addEventListener('load', async function () {
     // new ContentCall(1, "him", 1788866106449, 0);
 
     ProgressContentId = parseInt(localStorage.getItem("ProgressContentId"));
-    if (!ProgressContentId) ProgressContentId = -1;
+    if (!ProgressContentId) ProgressContentId = 50;
     
     if (ProgressContentId == -1) {
         new ContentCarde(1, "narrator", "cliquez-sur.png", "cliquez pour recevoir les message suivant");
