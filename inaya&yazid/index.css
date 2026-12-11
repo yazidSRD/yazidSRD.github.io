@@ -42,11 +42,14 @@ body {
     -ms-overflow-style: none;  /* IE and Edge */
     touch-action: pan-y;
     justify-self: center;
-    background-color: #c2c2c2;
-    mask-image:
-        linear-gradient(to bottom, rgba(0, 0, 0, 0.1), black env(safe-area-inset-top), black calc(100% - env(safe-area-inset-bottom) - 50px), rgba(0, 0, 0, 0.1));
-
     mask-composite: intersect;
+    mask-image:
+        linear-gradient(to bottom, 
+        rgba(0, 0, 0, 0.1), 
+        black env(safe-area-inset-top), 
+        black calc(100% - env(safe-area-inset-bottom) - 50px), 
+        rgba(0, 0, 0, 0.1));
+
 }
 #conv::-webkit-scrollbar {
   display: none;
