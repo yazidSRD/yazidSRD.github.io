@@ -46,7 +46,7 @@ class Content {
         const conv = document.getElementById("conv");
 
         conv.scrollTo({
-            top         : this.div.offsetTop+this.div.offsetHeight-conv.offsetHeight+9,
+            top         : this.div.offsetTop+this.div.offsetHeight-conv.offsetHeight+9+60,
             behavior    : "smooth"
         });
     }
