@@ -33,7 +33,7 @@ body {
     /* overflow: scroll; */
     /* overflow-x: visible; */
     box-sizing: border-box;
-    padding: env(safe-area-inset-top) 15px 0px 15px;
+    padding: env(safe-area-inset-top) 15px 60px 15px;
     overflow-y: scroll;
     -ms-overflow-style: none;  /* IE and Edge */
     touch-action: pan-y;

@@ -17,7 +17,7 @@ var text = "";
 
 const MaxContent        = 100;
 var CurrentContentId    = 0;
-var ProgressContentId   = -1;
+var ProgressContentId   = 50;
 
 const Modes = Object.freeze({
     Explorer    : "explorer",
@@ -122,7 +122,8 @@ document.head.appendChild(style);
 
 const sheet = style.sheet;
 
-sheet.insertRule('.contentHour {}');
+sheet.insertRule('.contentHour {}', 0);
+sheet.insertRule('#conv {}', 1);
 
 window.addEventListener('load', async function () {
     DivConv = document.querySelector("#conv");
@@ -160,7 +161,7 @@ window.addEventListener('load', async function () {
     setInterval(function name(params) {
         if (MouseStartX != null) return;
         
-        var step = 1;
+        var step = 2;
 
         sheet.cssRules[0].style.width = Math.max(0,parseInt(sheet.cssRules[0].style.width)-step);
         
@@ -208,6 +209,8 @@ var writing = false;
 async function clickLoandMsg() {
     if (writing) return;
     writing = true;
+    
+    sheet.cssRules[1].style.overflowY = "hidden";
 
     const user  = inaya[ProgressContentId+1].From;
 
@@ -220,6 +223,8 @@ async function clickLoandMsg() {
     }
 
     localStorage.setItem("ProgressContentId", ProgressContentId);
+
+    sheet.cssRules[1].style.overflowY = "scroll";
 
     writing = false;
 }
