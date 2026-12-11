@@ -12,7 +12,6 @@ function formatTime(seconds) {
 
 var DivConv;
 
-let MouseStartX = null;
 var text = "";
 
 const MaxContent        = 100;
@@ -127,50 +126,6 @@ sheet.insertRule('#conv {}', 1);
 
 window.addEventListener('load', async function () {
     DivConv = document.querySelector("#conv");
-
-    
-    DivConv.addEventListener('pointerdown', (e) => {
-        if (MouseStartX != null) return;
-        MouseStartX = e.clientX;
-
-        if (parseInt(sheet.cssRules[0].style.width)<0) sheet.cssRules[0].style.width = 0;
-        if (parseInt(sheet.cssRules[0].style.marginLeft)<0) sheet.cssRules[0].style.marginLeft = 0;
-    }, true);
-
-
-    DivConv.addEventListener('pointermove', (e) => {
-        if (MouseStartX == null) return;
-        var lenght = MouseStartX-e.clientX;
-        
-        lenght -= 50;
-
-        sheet.cssRules[0].style.width = Math.min(lenght-15, 40);
-        sheet.cssRules[0].style.marginLeft = Math.max(Math.min(lenght, 15),0);
-    }, true);
-
-    DivConv.addEventListener('pointerup', (e) => {
-        MouseStartX = null;
-    }, true);
-    // DivConv.addEventListener('pointercancel', (e) => {
-    //     MouseStartX = null;
-    // });
-    // DivConv.addEventListener('pointerleave', (e) => {
-    //     MouseStartX = null;
-    // });
-
-    setInterval(function name(params) {
-        if (MouseStartX != null) return;
-        
-        var step = 2;
-
-        sheet.cssRules[0].style.width = Math.max(0,parseInt(sheet.cssRules[0].style.width)-step);
-        
-        if (parseInt(sheet.cssRules[0].style.width) != 0) return;
-
-        sheet.cssRules[0].style.marginLeft = Math.max(0,parseInt(sheet.cssRules[0].style.marginLeft)-step);
-    
-    
-    }, 0)
 
 
     // addEventListener("click", clickLoandMsg)
