@@ -143,8 +143,8 @@ window.addEventListener('load', async function () {
         
         lenght -= 50;
 
-        sheet.cssRules[0].style.width = Math.min(lenght-25, 60);
-        sheet.cssRules[0].style.marginLeft = Math.max(Math.min(lenght, 25),0);
+        sheet.cssRules[0].style.width = Math.min(lenght-15, 40);
+        sheet.cssRules[0].style.marginLeft = Math.max(Math.min(lenght, 15),0);
     }, true);
 
     DivConv.addEventListener('pointerup', (e) => {

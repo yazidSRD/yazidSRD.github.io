@@ -17,7 +17,7 @@ class Content {
 
             const span = document.createElement("span");
             span.classList.add("contentHour");
-            span.innerText = `${date.getHours()}:${date.getMinutes()}`;
+            span.innerText = `${String(date.getHours()).padStart(2, '0')}:${String(date.getMinutes()).padStart(2, '0')}`;
 
             this.div.append(span);
         }
