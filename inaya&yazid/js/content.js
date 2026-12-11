@@ -45,8 +45,12 @@ class Content {
     GoTo() {
         const conv = document.getElementById("conv");
 
+        var top = this.div.offsetTop+this.div.offsetHeight-conv.offsetHeight+9;
+        top     += parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--safe-bottom"));
+        top     += 50;
+
         conv.scrollTo({
-            top         : this.div.offsetTop+this.div.offsetHeight-conv.offsetHeight+9+60,
+            top         : top,
             behavior    : "smooth"
         });
     }
