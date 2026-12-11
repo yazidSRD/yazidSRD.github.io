@@ -148,7 +148,7 @@ window.addEventListener('load', async function () {
     // new ContentCall(1, "him", 1788866106449, 0);
 
     ProgressContentId = parseInt(localStorage.getItem("ProgressContentId"));
-    if (!ProgressContentId) ProgressContentId = 50;
+    if (!ProgressContentId) ProgressContentId = -1;
     
     if (ProgressContentId == -1) {
         new ContentCarde(1, "narrator", "cliquez-sur.png", "cliquez pour recevoir les message suivant");
