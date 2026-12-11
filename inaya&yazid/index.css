@@ -19,7 +19,7 @@ body {
     background-color: #000000;
     color: #ffffff;
     overflow: hidden;
-    background-color: aqua;
+    background-color: rgb(0, 255, 64);
 }
 
 #conv {
@@ -38,7 +38,8 @@ body {
     touch-action: pan-y;
     background-color: #bbff00;
     justify-self: center;
-    /* position: relative; */
+    position: relative;
+    top: -50px;
 }
 #conv::-webkit-scrollbar {
   display: none;
