@@ -23,8 +23,9 @@ body {
     /* display: flex; */
     /* flex-direction: column; */
     /* align-items: center; */
-    background-color: #000000;
+    /* background-color: #000000; */
     color: #ffffff;
+    overscroll-behavior-y: contain;
 }
 
 #conv {
