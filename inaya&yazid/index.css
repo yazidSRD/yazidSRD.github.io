@@ -45,10 +45,12 @@ body {
     mask-composite: intersect;
     mask-image:
         linear-gradient(to bottom, 
-        rgba(0, 0, 0, 0.1), 
-        black env(safe-area-inset-top), 
-        black calc(100% - env(safe-area-inset-bottom) - 50px), 
-        rgba(0, 0, 0, 0.1));
+        rgba(0, 0, 0, .05), 
+        rgba(0, 0, 0, .8) calc(env(safe-area-inset-top) - 10px), 
+        rgba(0, 0, 0, 1) env(safe-area-inset-top), 
+        rgba(0, 0, 0, 1) calc(100% - env(safe-area-inset-bottom) - 50px), 
+        rgba(0, 0, 0, .8) calc(100% - env(safe-area-inset-bottom) - 40px), 
+        rgba(0, 0, 0, .05));
 
 }
 #conv::-webkit-scrollbar {
