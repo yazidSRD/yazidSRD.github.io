@@ -1,7 +1,7 @@
 let MouseStartX = null;
 let lenght      = 0;
 let moveLenght  = 0;
-let step        = .1;
+let step        = 2;
 
 window.addEventListener('load', async function () {
     DivConv = document.querySelector("#conv");
