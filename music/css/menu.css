@@ -1,0 +1,35 @@
+#menu {
+    height: 60px;
+    justify-self: center;
+    width: calc(100% - 40px);
+    border-radius: 100px;
+    background-color: red;
+    margin: 0 20px 0 20px;
+    padding: 3px;
+    box-sizing: border-box;
+    bottom: 20px;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    /* gap: 10px; */
+    /* z-index: 10000; */
+}
+
+#menu > div {
+    height: 100%;
+    aspect-ratio: 1;
+    background-color: aqua;
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+#menu > div:nth-child(1) > img {
+    padding: 0px;
+}
+
+#menu > div > img {
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    aspect-ratio: 1;
+}

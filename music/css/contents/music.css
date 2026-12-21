@@ -1,0 +1,52 @@
+.contentMusic {
+    width: 100%;
+    height: 80px;
+    background-color: chocolate;
+    display: flex;
+}
+
+.contentMusic > .cover {
+    /* width: 100%; */
+    height: 100%;
+    aspect-ratio: 1;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.contentMusic > .cover > img {
+    /* width: 100%; */
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 20px;
+}
+
+.contentMusic > .title {
+    flex: 1;
+    height: 100%;
+    align-content: center;
+    font-weight: bold;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.contentMusic > .play {
+    /* width: 100%; */
+    height: 100%;
+    aspect-ratio: 1;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.contentMusic > .play > img {
+    /* width: 100%; */
+    height: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    aspect-ratio: 1;
+    background-color: aliceblue;
+    border-radius: 100px;
+    overflow: visible;
+}
