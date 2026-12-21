@@ -7,7 +7,7 @@ export function GetMusics() {
 }
 
 export function GetImage(id) {
-    return `/files/images/${Images.Data[id].Src}`
+    return `/music/files/images/${Images.Data[id].Src}`
 }
 
 export function GetArtist(id) {
