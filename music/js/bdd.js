@@ -1,6 +1,6 @@
-import * as Musics from "/json/musics.js";
-import * as Images from "/json/images.js";
-import * as Artists from "/json/artists.js";
+import * as Musics from "/music/json/musics.js";
+import * as Images from "/music/json/images.js";
+import * as Artists from "/music/json/artists.js";
 
 export function GetMusics() {
     return Musics.Data;

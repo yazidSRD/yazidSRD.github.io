@@ -1,5 +1,5 @@
-import * as Bdd from "/js/bdd.js";
-import * as ContentMusic from "/js/contents/music.js";
+import * as Bdd from "/music/js/bdd.js";
+import * as ContentMusic from "/music/js/contents/music.js";
 
 const Div   = document.createElement("div");
 

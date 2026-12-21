@@ -1,4 +1,4 @@
-import * as Bdd from "/js/bdd.js";
+import * as Bdd from "/music/js/bdd.js";
 
 document.head.insertAdjacentHTML(
     "afterbegin",
